@@ -34,6 +34,14 @@ flowchart LR
 
 The diagram is a conceptual illustration, not a screenshot or proof of a production GitHub integration.
 
+## See a concrete example
+
+[![Illustrated example of a supervised workflow, not a screenshot](assets/supervised-workflow.svg)](DEMO.md)
+
+[Walk through a fictional failing test](DEMO.md) · [Spanish version](DEMO.es.md) · [FAQ](FAQ.md)
+
+This illustration uses synthetic data; it does not show a live GitHub App or an actual product screenshot.
+
 ## Development evidence
 
 Snapshot: **December 8, 2026**. These are internal development observations, not independent certification.

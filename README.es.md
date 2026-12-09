@@ -16,6 +16,14 @@ Doce especializaciones definidas, controles explícitos de aprobación, memoria 
 
 La meta es apoyar a desarrolladores y equipos que necesitan más control sobre el trabajo asistido por IA, sin depender necesariamente de servicios de inferencia pagos.
 
+## Conocé el flujo previsto
+
+[![Ejemplo ilustrado de un flujo supervisado, no una captura real](assets/supervised-workflow.svg)](DEMO.es.md)
+
+[Demostración conceptual en español](DEMO.es.md) · [Versión inglesa](DEMO.md) · [Preguntas frecuentes](FAQ.md).
+
+Escenario ficticio: no muestra una GitHub App funcional ni una captura del motor.
+
 ## Evidencia de desarrollo
 
 Corte al **8 de diciembre de 2026**, validaciones internas:
