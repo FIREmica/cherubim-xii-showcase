@@ -1,0 +1,45 @@
+name: Early access / Acceso anticipado
+description: Express interest in a future private evaluation. Public, no personal data.
+title: "[Early access] "
+labels: ["early-access"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not include emails, credentials, real repository URLs, private code or customer data. Access is not guaranteed.
+        Este formulario es público. No incluyas datos personales, secretos ni información privada.
+  - type: dropdown
+    id: interest
+    attributes:
+      label: Primary interest / Interés principal
+      options:
+        - Local AI orchestration
+        - Software engineering workflows
+        - Audit and review
+        - Research and evaluation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Desired use case / Caso de uso deseado
+      description: Describe a generic or synthetic example only.
+      placeholder: I would like to evaluate...
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Preferred language / Idioma
+      options:
+        - English
+        - Español
+        - Either
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Public submission / Envío público
+      options:
+        - label: I understand this is public, have removed sensitive information, and understand access is not guaranteed.
+          required: true

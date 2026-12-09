@@ -1,0 +1,15 @@
+# Showcase contains authored Markdown and issue templates only.
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.sqlite*
+*.db
+*.log
+*.zip
+*.gguf
+node_modules/
+dist/
+var/

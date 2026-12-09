@@ -1,0 +1,29 @@
+name: Use case / Caso de uso
+description: Suggest a generic software-development workflow for future evaluation.
+title: "[Use case] "
+labels: ["use-case"]
+body:
+  - type: markdown
+    attributes:
+      value: Public issue. Do not share private code, credentials, personal data or customer information.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Problema
+      description: What generic task should a supervised assistant help with?
+    validations:
+      required: true
+  - type: textarea
+    id: success
+    attributes:
+      label: Success criteria / Criterios de éxito
+      description: What would count as an observable useful result?
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Public feedback
+      options:
+        - label: I have removed sensitive and private information.
+          required: true
